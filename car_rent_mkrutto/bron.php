@@ -6,7 +6,7 @@ if (isset($_SESSION['user_id']) && isset($_GET['car_id']) && isset($_GET['rtime'
     $kokku_paring = "SELECT COUNT(*) FROM reservations";
     $kokku_tulemus = mysqli_query($yhendus, $kokku_paring);
     $ridu_kokku = mysqli_fetch_array($kokku_tulemus)[0];
-    $rows = $ridu_kokku;
+    $rows = $ridu_kokku+1;
 
     $resid = $rows;
     $userid = $_SESSION['user_id'];
